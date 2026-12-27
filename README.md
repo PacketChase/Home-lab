@@ -42,7 +42,8 @@ Currently building the Linux environment and configuring remote administration c
 - Started SSH service.
 - Verified SSH service was running.
 - Successfully tested local SSH connection.
-
+- Configured Tailscale TCP forwarding for SSH.
+- Established remote SSH access through the private Tailscale network.
 ### 03 — Remote Access Preparation
 
 - Verified Tailscale connectivity on Windows.
